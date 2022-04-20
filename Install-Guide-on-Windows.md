@@ -21,7 +21,7 @@ bash Miniconda3-py39_4.11.0-Linux-x86_64.sh
 ```
 The first command downloads a specific version of miniconda that I know works as of 2022. One day, it may point to a dead link and you'll have to find Miniconda yourself. But hopefully that won't be for a long time, and hopefully I'll keep this page sufficiently updated for it not to matter. The second command runs the install process, which may prompt you to confirm installation and read a license agreement.
 
-Run one more command to do some quick configuration of our newly installed copy of Conda:
+Run one more command to do some quick configuration of our newly installed copy of Conda:  
 `conda config --set auto_activate_base false`
 
 ## Install Pipeline
