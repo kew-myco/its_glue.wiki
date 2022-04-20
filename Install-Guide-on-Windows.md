@@ -20,18 +20,21 @@ Run the following commands in an WSL Ubuntu session:
 wget https://repo.anaconda.com/miniconda/Miniconda3-py39_4.11.0-Linux-x86_64.sh
 bash Miniconda3-py39_4.11.0-Linux-x86_64.sh
 ```
-The first command downloads a specific version of miniconda that I know works as of 2022. One day, it may point to a dead link and you'll have to find Miniconda yourself. But hopefully that won't be for a long time, and hopefully I'll keep this page sufficiently updated for it not to matter.
+The first command downloads a specific version of miniconda that I know works as of 2022. One day, it may point to a dead link and you'll have to find Miniconda yourself. But hopefully that won't be for a long time, and hopefully I'll keep this page sufficiently updated for it not to matter. The second command runs the install process, which may prompt you to confirm installation and read a license agreement.
 
 Run one more command to do some quick configuration of our newly installed copy of Conda:
 `conda config --set auto_activate_base false`
 
 ## Install Pipeline
 
-Run the following command in an WSL Ubuntu session:
+**Run the following commands in an WSL Ubuntu session:**
+
+First, clone the repository - this will download the pipeline in a folder that is linked to this repository allowing you to update it as needed:
 `git clone https://github.com/kew-myco/its_glue.git`
 
-`cd its_glue`
+Enter into the directory that git just created: `cd its_glue` - this is the top level directory of the pipeline.
 
+Modify some scripts so we can run them.
 ```
 chmod +x ./scripts/CREATE_ENV.sh
 chmod +x ./scripts/pipe_one.trace_its.sh
@@ -40,6 +43,6 @@ chmod +x ./scripts/pipe_two.classify_cluster.sh
 
 `./scripts/CREATE_ENV.sh` => installing the pipeline dependencies
 
-
+## Usage notes on Windows 
 
 explorer.exe . => to find the location of the ubuntu install
