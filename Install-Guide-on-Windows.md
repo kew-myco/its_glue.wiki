@@ -3,11 +3,12 @@
 ## Install Windows Subsystem for Linux, and Ubuntu
 
 Open powershell as administrator (search it in the task bar, right click, run as administrator).  
-Run the following command: `wsl --install -d Ubuntu`
+Run the following command:  
+`wsl --install -d Ubuntu`
 
 After an initial install, the Ubuntu terminal will open and finish up installing. The Ubuntu terminal will then ask you for a username - the shorter the better, and a password. The password prompt will not give an indication you are typing in it, it will just stay blank, but it is working.
 
-Once that's done, in the Ubuntu session run:
+Once that's done, in the Ubuntu session run:  
 `sudo apt update && sudo apt upgrade`
 
 Congrats, you now have a working WSL Ubuntu environment (and by extension, bash and git, which will come in handy later). It should have been added to your start menu searchbar, you can find it by searching 'Ubuntu'.
@@ -31,7 +32,9 @@ Run one more command to do some quick configuration of our newly installed copy 
 First, clone the repository - this will download the pipeline in a folder that is linked to this repository allowing you to update it as needed:
 `git clone https://github.com/kew-myco/its_glue.git`
 
-Enter into the directory that git just created via the command: `cd its_glue`  
+Enter into the directory that git just created via the command:  
+`cd its_glue`  
+
 This is the top level directory of the pipeline.
 
 Run these commands to modify permissions on the scripts, allowing us to execute them.
@@ -42,7 +45,8 @@ chmod +x ./scripts/pipe_two.classify_cluster.sh
 ```
 
 Finally run the following command to set up the Conda environment for the pipeline and install packages:  
-`./scripts/CREATE_ENV.sh`
+`./scripts/CREATE_ENV.sh`  
+
 You will be prompted to confirm package installation by Conda.
 
 All done! You're good to start using the pipeline via WSL
