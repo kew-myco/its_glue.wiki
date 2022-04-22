@@ -29,7 +29,7 @@ Run one more command to do some quick configuration of our newly installed copy 
 
 Run the following commands in an WSL Ubuntu terminal session:
 
-First, clone the repository - this will download the pipeline in a folder that is linked to this repository allowing you to update it as needed:  
+If you are keeping up with development updates via git (preinstalled on Ubuntu!), first, clone the repository - this will download the pipeline in a folder that is linked to this repository allowing you to update it as needed:  
 `git clone https://github.com/kew-myco/its_glue.git`
 
 Enter into the directory that git just created via the command:  
