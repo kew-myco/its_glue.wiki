@@ -15,7 +15,7 @@ Congrats, you now have a working WSL Ubuntu environment (and by extension, bash 
 
 ## Install Conda
 
-Run the following commands in an WSL Ubuntu session:
+Run the following commands in an WSL Ubuntu terminal session:
 ```
 wget https://repo.anaconda.com/miniconda/Miniconda3-py39_4.11.0-Linux-x86_64.sh
 bash Miniconda3-py39_4.11.0-Linux-x86_64.sh
@@ -27,7 +27,7 @@ Run one more command to do some quick configuration of our newly installed copy 
 
 ## Install Pipeline
 
-**Run the following commands in an WSL Ubuntu session:**
+Run the following commands in an WSL Ubuntu terminal session:
 
 First, clone the repository - this will download the pipeline in a folder that is linked to this repository allowing you to update it as needed:
 `git clone https://github.com/kew-myco/its_glue.git`
