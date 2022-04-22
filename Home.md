@@ -7,5 +7,4 @@ Please use the sidebar to find info on various topics
 <br>   
 
 **TODO:**  
- - Document output  
- - Document install on Mac
+ - Document output 
