@@ -2,14 +2,14 @@
 
 ## Install Brew and Git (technically optional)
 
-Homebrew is a package manager for MacOS, which will allow us to install git, which I recommend to keep up with development updates. It is not strictly necessary.
+Homebrew is a package manager for MacOS, which will allow us to install Git (Git is as far as I know not installed on mac by default). I recommend using Git to keep up with development updates. It is not strictly necessary.
 
 To install homebrew run the following commands in a terminal session:
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-Once this is complete, to install git:
+Once this is complete, to install Git:
 ```
 brew install git
 ```
