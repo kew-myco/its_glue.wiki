@@ -41,7 +41,7 @@ Run these commands to modify permissions on the scripts, allowing us to execute 
 ```
 chmod +x ./scripts/CREATE_ENV.sh
 chmod +x ./scripts/pipe_one.trace_its.sh
-chmod +x ./scripts/pipe_two.classify_cluster.sh
+chmod +x ./scripts/pipe_two.cluster_classify.sh
 ```
 
 Finally run the following command to set up the Conda environment for the pipeline and install packages:  
