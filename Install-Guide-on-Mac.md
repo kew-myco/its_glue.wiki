@@ -1,6 +1,6 @@
 # Install Guide for Mac OS
 
-**Install on Mac is tricky and not recommended**
+**Install on Mac is tricky and not recommended** - it requires building Tracy from source. CREATE_ENV.sh attempts to take care of this for you but there is **no guarantee** it will succeed. Using the pipeline on linux is thoroughly recommended.
 
 ## Install Brew and Git (technically optional)
 
