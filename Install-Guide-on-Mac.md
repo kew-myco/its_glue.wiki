@@ -1,17 +1,12 @@
 **Install on Mac is tricky and not recommended** - it requires building Tracy from source. `CREATE_ENV.sh` attempts to take care of this for you but there is **no guarantee** it will succeed. Using the pipeline on linux is thoroughly recommended.
 
-## Install Brew and Git (technically optional)
+## Install Homebrew
 
-Homebrew is a package manager for MacOS, which will allow us to install Git (Git is as far as I know not installed on mac by default). I recommend using Git to keep up with development updates. It is not strictly necessary.
+Homebrew is a package manager for MacOS, which will allow us to install the requirements needed to set up the pipeline on Mac.
 
 To install homebrew run the following commands in a terminal session:
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
-
-Once this is complete, to install Git:
-```
-brew install git
 ```
 
 ## Install Conda
@@ -28,25 +23,31 @@ Run one more command to do some quick configuration of our newly installed copy 
 
 ## Install Pipeline
 
-Run the following commands in a terminal session:
+Run the following commands in an WSL Ubuntu terminal session:
 
-If you are using git to keep up with development, clone the repository using git - this will download the pipeline in a folder that is linked to this repository allowing you to update it as needed:  
-`git clone https://github.com/kew-myco/its_glue.git`
+```
+wget https://github.com/kew-myco/its_glue/releases/download/v1.0.0/its_glue_v1.0.0_MAC.zip
+unzip its_glue_v1.0.0_MAC.zip
+```
+This downloads and unzips the latest official release of the pipeline as of May 2022. If there is a future release, hopefully I remember to update this wiki - but it's as simple as updating the version number in both commands to match the newest release.
 
-Enter into the directory that git just created via the command (This is the top-level directory of the pipeline):  
-`cd its_glue`  
+Enter into the unzipped directory via:  
+`cd its_glue_v1.0.0_MAC`  
+
+This is the top level directory of the pipeline.
 
 Run these commands to modify permissions on the scripts, allowing us to execute them.
 ```
 chmod +x ./scripts/CREATE_ENV.sh
-chmod +x ./scripts/pipe_one.trace_its.sh
-chmod +x ./scripts/pipe_two.cluster_classify.sh
+chmod +x ./pipe_one.trace_its.sh
+chmod +x ./pipe_two.cluster_classify.sh
 ```
 
 Finally run the following command to set up the Conda environment for the pipeline and install packages:  
 `./scripts/CREATE_ENV.sh`  
 
+`CREATE_ENV.sh` will have Conda install all the necessary dependencies for you in a self contained Conda environment. It seems the easiest way to ensure everyone is able to run things without having to worry about installing the specific tools the pipeline relies on. This does mean that you have to run all the scripts from within the top-level pipeline directory.
+
 You will be prompted to confirm package installation by Conda.
 
 All done! You're good to start using the pipeline on Mac
-
