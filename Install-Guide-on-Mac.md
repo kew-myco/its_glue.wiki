@@ -23,7 +23,7 @@ Run one more command to do some quick configuration of our newly installed copy 
 
 ## Install Pipeline
 
-Run the following commands in an WSL Ubuntu terminal session:
+Run the following commands in a terminal session:
 
 ```
 wget https://github.com/kew-myco/its_glue/releases/download/v1.0.0/its_glue_v1.0.0_MAC.zip
