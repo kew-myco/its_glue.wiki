@@ -1,5 +1,3 @@
-# Install Guide on Linux
-
 Linux is the native home of its_glue, so if you're on Linux, great.
 
 ## Install Conda
