@@ -1,6 +1,6 @@
 # Install Guide for Windows 7 and Later
 
-## Install Windows Subsystem for Linux/Ubuntu
+## Install Windows Subsystem for Linux
 
 Open powershell as administrator (search it in the task bar, right click, run as administrator).  
 Run the following command:  
