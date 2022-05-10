@@ -44,8 +44,8 @@ This is the top level directory of the pipeline.
 Run these commands to modify permissions on the scripts, allowing us to execute them.
 ```
 chmod +x ./scripts/CREATE_ENV.sh
-chmod +x ./scripts/pipe_one.trace_its.sh
-chmod +x ./scripts/pipe_two.cluster_classify.sh
+chmod +x ./pipe_one.trace_its.sh
+chmod +x ./pipe_two.cluster_classify.sh
 ```
 
 Finally run the following command to set up the Conda environment for the pipeline and install packages:  
