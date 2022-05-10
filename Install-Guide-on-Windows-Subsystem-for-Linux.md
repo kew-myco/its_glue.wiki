@@ -1,6 +1,6 @@
 # Install Guide for Windows 7 and Later
 
-## Install Windows Subsystem for Linux, and Ubuntu
+## Install Windows Subsystem for Linux/Ubuntu
 
 Open powershell as administrator (search it in the task bar, right click, run as administrator).  
 Run the following command:  
@@ -29,11 +29,14 @@ Run one more command to do some quick configuration of our newly installed copy 
 
 Run the following commands in an WSL Ubuntu terminal session:
 
-If you are keeping up with development updates via git (preinstalled on Ubuntu!), first, clone the repository - this will download the pipeline in a folder that is linked to this repository allowing you to update it as needed:  
-`git clone https://github.com/kew-myco/its_glue.git`
+```
+wget https://github.com/kew-myco/its_glue/releases/download/v1.0.0/its_glue_v1.0.0_LINUX.zip
+unzip its_glue_v1.0.0_LINUX.zip
 
-Enter into the directory that git just created via the command:  
-`cd its_glue`  
+This downloads and unzips the latest official release of the pipeline as of May 2022. If there is a future release, hopefully I remember to update this wiki - but it's as simple as updating the version number in both commands to match the newest release.
+
+Enter into the unzipped directory via:  
+`cd its_glue_v1.0.0_LINUX`  
 
 This is the top level directory of the pipeline.
 
