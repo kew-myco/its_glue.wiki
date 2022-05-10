@@ -40,6 +40,8 @@ chmod +x ./pipe_two.cluster_classify.sh
 Finally run the following command to set up the Conda environment for the pipeline and install packages:  
 `./scripts/CREATE_ENV.sh`  
 
+`CREATE_ENV.sh` will have Conda install all the necessary dependencies for you in a self contained Conda environment. It seems the easiest way to ensure everyone is able to run things without having to worry about installing the specific tools the pipeline relies on. This does mean that you have to run all the scripts from within the top-level pipeline directory.
+
 You will be prompted to confirm package installation by Conda.
 
 All done! You're good to start using the pipeline.
