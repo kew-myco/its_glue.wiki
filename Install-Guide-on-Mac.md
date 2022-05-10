@@ -2,7 +2,7 @@
 
 ## Install Homebrew
 
-Homebrew is a package manager for MacOS, which will allow us to install the requirements needed to set up the pipeline on Mac.
+Homebrew is a package manager for MacOS, which will allow us to install the requirements needed to set up the pipeline.
 
 To install homebrew run the following commands in a terminal session:
 ```
