@@ -1,0 +1,45 @@
+# Install Guide on Linux
+
+Linux is the native home of its_glue, so if you're on Linux, great.
+
+## Install Conda
+
+Run the following commands in a terminal session:
+```
+wget https://repo.anaconda.com/miniconda/Miniconda3-py39_4.11.0-Linux-x86_64.sh
+bash Miniconda3-py39_4.11.0-Linux-x86_64.sh
+```
+
+The first command downloads a specific version of miniconda that I know works as of 2022. One day, it may point to a dead link and you'll have to find Miniconda yourself. But hopefully that won't be for a long time, and hopefully I'll keep this page sufficiently updated for it not to matter. The second command runs the install process, which may prompt you to confirm installation and read a license agreement.
+
+Run one more command to do some quick configuration of our newly installed copy of Conda:  
+`conda config --set auto_activate_base false`
+
+## Install Pipeline
+
+Run the following commands in a terminal session:
+
+```
+wget https://github.com/kew-myco/its_glue/releases/download/v1.0.0/its_glue_v1.0.0_LINUX.zip
+unzip its_glue_v1.0.0_LINUX.zip
+```
+This downloads and unzips the latest official release of the pipeline as of May 2022. If there is a future release, hopefully I remember to update this wiki - but it's as simple as updating the version number in both commands to match the newest release.
+
+Enter into the unzipped directory via:  
+`cd its_glue_v1.0.0_LINUX`  
+
+This is the top level directory of the pipeline.
+
+Run these commands to modify permissions on the scripts, allowing us to execute them.
+```
+chmod +x ./scripts/CREATE_ENV.sh
+chmod +x ./pipe_one.trace_its.sh
+chmod +x ./pipe_two.cluster_classify.sh
+```
+
+Finally run the following command to set up the Conda environment for the pipeline and install packages:  
+`./scripts/CREATE_ENV.sh`  
+
+You will be prompted to confirm package installation by Conda.
+
+All done! You're good to start using the pipeline.
