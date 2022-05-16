@@ -26,16 +26,15 @@ Run one more command to do some quick configuration of our newly installed copy 
 
 ## Install Pipeline
 
-Run the following commands in an WSL Ubuntu terminal session:
+Run the following commands in an WSL Ubuntu terminal session, replacing `*VERSION*` with the appropriate version number, e.g. `v1.1.0`:
 
 ```
-wget https://github.com/kew-myco/its_glue/releases/download/v1.0.0/its_glue_v1.0.0_LINUX.zip
-unzip its_glue_v1.0.0_LINUX.zip
+wget https://github.com/kew-myco/its_glue/releases/download/*VERSION*/its_glue_*VERSION*_LINUX.zip
+unzip its_glue_*VERSION*_LINUX.zip
 ```
-This downloads and unzips the latest official release of the pipeline as of May 2022. If there is a future release, hopefully I remember to update this wiki - but it's as simple as updating the version number in both commands to match the newest release.
 
 Enter into the unzipped directory via:  
-`cd its_glue_v1.0.0_LINUX`  
+`cd its_glue_*VERSION*_LINUX`  
 
 This is the top level directory of the pipeline.
 
